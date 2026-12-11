@@ -29,6 +29,11 @@ import {
 const logoSrc = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/ldg-ribbon-logo.webp`;
 
 import { content, type Language } from "./content/translations";
+import { publishedSnapshot } from "./content/published-snapshot.generated";
+
+// Content published when the site was built, so the static HTML (and search engines) already
+// show the real projects. Firestore then keeps it current without a rebuild.
+const initialContent = publishedSnapshot.content ?? defaultSiteContent;
 
 const serviceIcons = [Database, BarChart3, Code2, Boxes, Cloud, Network];
 const solutionIcons = [Layers3, Network, Database];
@@ -45,7 +50,10 @@ function readPreview() {
 
 export default function Home() {
   const [language, setLanguage] = useState<Language>("ar");
-  const [siteContent, setSiteContent] = useState(defaultSiteContent);
+  const [siteContent, setSiteContent] = useState(initialContent);
+  // Images from the build snapshot, served as files; dropped once live content arrives.
+  const [buildAssets, setBuildAssets] = useState(publishedSnapshot.assets);
+  const builtImage = (key: string) => buildAssets[key] ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${buildAssets[key]}` : "";
   const [previewMode, setPreviewMode] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [selectedProduct, setSelectedProduct] = useState(0);
@@ -69,7 +77,7 @@ export default function Home() {
     aboutText: siteContent.aboutDescription[language],
     contactText: siteContent.contactDescription[language],
   };
-  const currentLogo = safeImage(siteContent.logo) || logoSrc;
+  const currentLogo = safeImage(siteContent.logo) || builtImage("logo") || logoSrc;
   const rtl = language === "ar";
   const navIds = [
     "about",
@@ -89,13 +97,17 @@ export default function Home() {
       void Promise.resolve().then(() => {
         if (stopped) return;
         setSiteContent(preview);
+        setBuildAssets({});
         setPreviewMode(true);
       });
       return () => { stopped = true; };
     }
     import('@/services/firebase/content-repository').then(({watchPublished}) => {
       if (stopped) return;
-      unsubscribe = watchPublished(setSiteContent, () => { /* Keep the static fallback available offline. */ });
+      unsubscribe = watchPublished((live) => {
+        setSiteContent(live);
+        setBuildAssets({});
+      }, () => { /* Keep the content from the build available offline. */ });
     }).catch(() => {});
     return () => { stopped = true; unsubscribe?.(); };
   }, []);
@@ -371,7 +383,7 @@ export default function Home() {
       </section>
 
       {siteContent.partners.some(partner => partner.visible) ? <section className="partners-section section-pad" aria-label={rtl ? 'شركاؤنا' : 'Our partners'}><div className="section-kicker"><span/>{rtl ? 'شركاؤنا' : 'Our partners'}</div><div className="partners-grid">{siteContent.partners.filter(partner => partner.visible).map(partner => {
-        const inner = <>{safeImage(partner.image) ? <img src={safeImage(partner.image)} alt={partner.name} loading="lazy"/> : <span className="partner-monogram">{partner.name.slice(0,2)}</span>}<b>{partner.name}</b></>;
+        const inner = <>{safeImage(partner.image) || builtImage(`partner:${partner.id}`) ? <img src={safeImage(partner.image) || builtImage(`partner:${partner.id}`)} alt={partner.name} loading="lazy"/> : <span className="partner-monogram">{partner.name.slice(0,2)}</span>}<b>{partner.name}</b></>;
         return safeLink(partner.url) ? <a className="partner-item" href={safeLink(partner.url)} target="_blank" rel="noopener noreferrer" key={partner.id}>{inner}</a> : <div className="partner-item" key={partner.id}>{inner}</div>;
       })}</div></section> : null}
 
@@ -662,7 +674,7 @@ export default function Home() {
           <p>{t.projectsText}</p>
         </div>
         <div className="project-grid">
-          {siteContent.projects.length ? siteContent.projects.filter(project => project.visible).map((project,index) => <a className={`project-card ${index === 0 ? 'project-wide' : ''}`} href={safeLink(project.url) || '#contact'} target={safeLink(project.url) ? '_blank' : undefined} rel={safeLink(project.url) ? 'noopener noreferrer' : undefined} key={project.id}><div className="project-visual cms-project-visual">{safeImage(project.image) ? <img src={safeImage(project.image)} alt={project.title[language]} loading="lazy"/> : <Boxes size={52}/>}<span className="project-tag">{project.category[language]}</span></div><div className="project-caption"><span><small>{String(index+1).padStart(2,'0')} / {project.category[language]}</small><b>{project.title[language]}</b></span><ArrowUpRight size={19}/></div>{project.description[language] ? <p className="cms-project-description">{project.description[language]}</p> : null}</a>) : <>
+          {siteContent.projects.length ? siteContent.projects.filter(project => project.visible).map((project,index) => <a className={`project-card ${index === 0 ? 'project-wide' : ''}`} href={safeLink(project.url) || '#contact'} target={safeLink(project.url) ? '_blank' : undefined} rel={safeLink(project.url) ? 'noopener noreferrer' : undefined} key={project.id}><div className="project-visual cms-project-visual">{safeImage(project.image) || builtImage(`project:${project.id}`) ? <img src={safeImage(project.image) || builtImage(`project:${project.id}`)} alt={project.title[language]} loading="lazy"/> : <Boxes size={52}/>}<span className="project-tag">{project.category[language]}</span></div><div className="project-caption"><span><small>{String(index+1).padStart(2,'0')} / {project.category[language]}</small><b>{project.title[language]}</b></span><ArrowUpRight size={19}/></div>{project.description[language] ? <p className="cms-project-description">{project.description[language]}</p> : null}</a>) : <>
           <a className="project-card project-wide" href="#contact">
             <div className="project-visual project-visual-data">
               <div className="project-orbit" />
