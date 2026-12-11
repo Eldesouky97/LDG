@@ -8,10 +8,23 @@ import "@fontsource/plus-jakarta-sans/600.css";
 import "@fontsource/plus-jakarta-sans/700.css";
 import "@/site/styles/site.css";
 
+const title = "Lilian Data Group | البيانات والأنظمة والتحول الرقمي";
+const description =
+  "نصمم ونبني أنظمة رقمية وحلول بيانات تساعد المؤسسات على اتخاذ قرارات أوضح والنمو بثقة.";
+
 export const metadata: Metadata = {
-  title: "Lilian Data Group | البيانات والأنظمة والتحول الرقمي",
-  description:
-    "نصمم ونبني أنظمة رقمية وحلول بيانات تساعد المؤسسات على اتخاذ قرارات أوضح والنمو بثقة.",
+  metadataBase: new URL("https://liliandata.com"),
+  title,
+  description,
+  openGraph: {
+    type: "website",
+    siteName: "Lilian Data Group",
+    locale: "ar_EG",
+    title,
+    description,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Lilian Data Group" }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

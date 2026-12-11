@@ -197,7 +197,7 @@ button {
   gap: 10px;
   color: #78869e;
   font:
-    700 10px "Plus Jakarta Sans",
+    700 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -341,7 +341,7 @@ button {
   margin-top: -6px;
   color: #71809c;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -387,7 +387,7 @@ button {
   margin-top: 3px;
   color: #8c98aa;
   font:
-    500 9px "Plus Jakarta Sans",
+    500 11px "Plus Jakarta Sans",
     sans-serif;
 }
 .card-analytics {
@@ -425,7 +425,7 @@ button {
   inset-inline-end: 7%;
   top: 12%;
   color: #75839d;
-  font-size: 10px;
+  font-size: 11px;
 }
 .note-cross {
   color: var(--pink);
@@ -441,7 +441,7 @@ button {
   gap: 10px;
   color: #9aa5b7;
   font:
-    600 9px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
 }
 .bottom-mark-line {
@@ -561,7 +561,7 @@ button {
   position: absolute;
   color: #8695b0;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -681,7 +681,7 @@ button {
   margin-top: 23px;
   color: #91a0b9;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -764,7 +764,7 @@ button {
 }
 .solution-tab-copy small {
   color: #8b98ad;
-  font-size: 10px;
+  font-size: 11px;
 }
 .tab-arrow {
   color: #9ba8bb;
@@ -779,7 +779,7 @@ button {
   margin: auto 12px 7px;
   padding-top: 17px;
   color: #8291a9;
-  font-size: 10px;
+  font-size: 11px;
   border-top: 1px solid #edf1f7;
 }
 .solutions-footnote svg {
@@ -816,7 +816,7 @@ button {
   justify-content: space-between;
   color: #99a5b7;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -846,7 +846,7 @@ button {
 }
 .showcase-kicker {
   color: #8592a9;
-  font-size: 10px;
+  font-size: 11px;
 }
 .showcase-copy h3 {
   margin: 7px 0;
@@ -863,7 +863,7 @@ button {
   min-height: 38px;
   padding-inline: 13px;
   gap: 9px;
-  font-size: 10px;
+  font-size: 11px;
 }
 .showcase-actions {
   display: flex;
@@ -944,7 +944,7 @@ button {
   justify-content: space-between;
   color: #364865;
   font:
-    600 10px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
 }
 .window-title span {
@@ -1024,7 +1024,7 @@ button {
   gap: 8px;
   align-items: center;
   color: #7584a0;
-  font-size: 10px;
+  font-size: 11px;
 }
 .industries-section {
   display: grid;
@@ -1068,7 +1068,7 @@ button {
 .industry-number {
   color: #a2aec0;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
 }
 .industry-icon {
@@ -1183,7 +1183,7 @@ button {
   inset-inline-start: 15px;
   color: #8694ac;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -1318,7 +1318,7 @@ button {
 }
 .project-caption small {
   color: #94a0b2;
-  font-size: 8px;
+  font-size: 11px;
 }
 .project-caption b {
   font-size: 14px;
@@ -1414,7 +1414,7 @@ button {
   inset-inline-start: 13px;
   color: #95a1b5;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -1424,7 +1424,7 @@ button {
   margin-top: 15px;
   color: #8f9cb0;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -1439,7 +1439,7 @@ button {
   align-items: center;
   gap: 8px;
   color: var(--violet);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
 }
 .contact-section {
@@ -1508,7 +1508,7 @@ button {
   gap: 9px;
   color: #7585a0;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -1524,7 +1524,7 @@ button {
   width: 150px;
   height: 80px;
   inset-inline-end: 5%;
-  top: 48%;
+  bottom: 24px;
   border: 1px solid rgba(95, 146, 239, 0.3);
   border-radius: 50%;
   transform: rotate(-30deg);
@@ -1578,7 +1578,7 @@ button {
   display: grid;
   gap: 8px;
   color: #53637e;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
 }
 .form-row {
@@ -1644,7 +1644,7 @@ button {
 }
 .form-submit-row > span {
   color: #8190a8;
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.6;
 }
 .form-message {
@@ -1671,7 +1671,7 @@ button {
 .footer-line {
   color: #91a0b6;
   font:
-    600 8px "Plus Jakarta Sans",
+    600 11px "Plus Jakarta Sans",
     sans-serif;
   letter-spacing: 0;
 }
@@ -1680,7 +1680,7 @@ button {
   align-items: center;
   gap: 18px;
   color: #8e9bb0;
-  font-size: 9px;
+  font-size: 11px;
 }
 .footer-right a {
   width: 30px;
@@ -1699,7 +1699,7 @@ button {
 .partner-item img { width:130px; height:62px; object-fit:contain; }
 .partner-item b { font-size:12px; overflow-wrap:anywhere; }
 .partner-monogram { font-size:28px; color:var(--blue); font-weight:700; }
-.cms-project-visual img { width:100%; height:100%; object-fit:cover; }
+.cms-project-visual img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; padding:14px; }
 .cms-project-visual { background:#edf7fb; color:#168f9c; }
 .cms-project-visual .project-tag { background:#ffffffee; color:#425f73; padding:6px 9px; border-radius:3px; max-width:85%; }
 .cms-project-description { font-size:13px; line-height:1.9; color:var(--muted); margin-top:10px; }
@@ -1861,7 +1861,7 @@ button {
   }
   .language-toggle {
     gap: 4px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .header-cta {
     display: none;
@@ -1914,7 +1914,7 @@ button {
     padding: 0;
   }
   .eyebrow {
-    font-size: 8px;
+    font-size: 11px;
     letter-spacing: 0;
   }
   .hero-copy h1 {
@@ -1932,7 +1932,7 @@ button {
   }
   .hero-trust {
     margin-top: 25px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .hero-visual {
     height: min(91vw, 420px);
@@ -1964,7 +1964,7 @@ button {
   .visual-note {
     top: 4%;
     inset-inline-end: 2%;
-    font-size: 8px;
+    font-size: 11px;
   }
   .hero-bottom-mark {
     bottom: 17px;
@@ -2019,7 +2019,7 @@ button {
   }
   .service-en {
     margin-top: 17px;
-    font-size: 7px;
+    font-size: 11px;
     letter-spacing: 0;
   }
   .service-item h3 {
@@ -2059,7 +2059,7 @@ button {
     font-size: 11px;
   }
   .solution-tab-copy small {
-    font-size: 8px;
+    font-size: 11px;
     line-height: 1.5;
   }
   .tab-arrow,
@@ -2079,7 +2079,7 @@ button {
     font-size: 26px;
   }
   .showcase-copy p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .product-window {
     transform: perspective(900px) rotateY(-3deg) rotateX(2deg);
@@ -2132,7 +2132,7 @@ button {
     font-size: 12px;
   }
   .project-caption small {
-    font-size: 7px;
+    font-size: 11px;
   }
   .insights-section .section-heading {
     align-items: flex-start;
@@ -2152,7 +2152,7 @@ button {
     height: 135px;
   }
   .insight-art small {
-    font-size: 6px;
+    font-size: 11px;
   }
   .insight-meta {
     margin-top: 2px;
@@ -2163,7 +2163,7 @@ button {
     font-size: 13px;
   }
   .insight-link {
-    font-size: 9px;
+    font-size: 11px;
   }
   .contact-section {
     grid-template-columns: 1fr;
@@ -2182,7 +2182,7 @@ button {
   }
   .contact-orbit {
     inset-inline-end: 3%;
-    top: 44%;
+    bottom: 0;
     transform: scale(0.72) rotate(-30deg);
   }
   .contact-form {
@@ -2199,7 +2199,7 @@ button {
     gap: 9px;
   }
   .form-submit-row > span {
-    font-size: 8px;
+    font-size: 11px;
   }
   .site-footer {
     width: calc(100% - 36px);
@@ -2212,11 +2212,11 @@ button {
   .footer-line {
     order: 3;
     width: 100%;
-    font-size: 7px;
+    font-size: 11px;
   }
   .footer-right {
     gap: 8px;
-    font-size: 8px;
+    font-size: 11px;
   }
   .footer-right a {
     width: 27px;
@@ -2226,10 +2226,10 @@ button {
 @media (max-width: 390px) {
   .hero-copy h1 { font-size: 34px; }
   .brand-name {
-    font-size: 10px;
+    font-size: 11px;
   }
   .language-toggle {
-    font-size: 9px;
+    font-size: 11px;
   }
   .hero-copy h1 {
     font-size: 37px;
@@ -2240,7 +2240,7 @@ button {
   .button {
     gap: 8px;
     padding-inline: 12px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .service-item {
     padding-inline: 11px;
@@ -2399,3 +2399,16 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+.site-shell :is(h1, h2, h3), .hero-copy h1 span { text-wrap: balance; }
+/* Four projects read better as 2 x 2 than as three plus one orphan. */
+@media (min-width: 761px) {
+  .project-grid:has(> .project-card:nth-child(4):last-child) { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .project-grid:has(.cms-project-visual) { grid-template-columns: 1fr; }
+  .project-grid:has(.cms-project-visual) .project-wide { grid-column: auto; }
+  .showcase-body { grid-template-columns: 1fr; }
+}
+.legal-article a.button-primary { color: #fff; }
+@media (max-width: 560px) { .solution-showcase { padding-bottom: 54px; } }

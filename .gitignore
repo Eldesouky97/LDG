@@ -54,3 +54,4 @@ firebase-debug.log
 # published content snapshot (rebuilt by frontend/scripts/snapshot-published-content.mjs)
 /frontend/src/site/content/published-snapshot.generated.ts
 /frontend/public/content/
+.wrangler/

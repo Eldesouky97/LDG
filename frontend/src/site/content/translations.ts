@@ -89,7 +89,7 @@ export const content = {
       "ما الذي يجعل التحول الرقمي قابلًا للاستمرار؟",
       "كيف تختار بنية سحابية تناسب نموك؟",
     ],
-    read: "اقرأ المقال",
+    read: "ناقش الموضوع معنا",
     contactKicker: "الخطوة التالية تبدأ بسؤال",
     contactTitle: ["ما الذي يمكننا", "بناءه معًا؟"],
     contactText:
@@ -209,7 +209,7 @@ export const content = {
       "What makes digital transformation last?",
       "How to choose a cloud architecture for growth",
     ],
-    read: "Read article",
+    read: "Discuss this topic",
     contactKicker: "The next step starts with a question",
     contactTitle: ["What could we", "build together?"],
     contactText:

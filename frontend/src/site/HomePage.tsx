@@ -131,16 +131,15 @@ export default function Home() {
       });
     }, { threshold: 0.12 });
     targets.forEach((target) => {
+      // Live content re-runs this effect; what the visitor has already seen stays put.
+      if (target.classList.contains("is-revealed")) return;
       target.classList.add("reveal-ready");
       const siblings = target.parentElement?.children;
       const index = siblings ? Array.from(siblings).indexOf(target) : 0;
       target.style.setProperty("--reveal-delay", `${Math.min(index, 4) * 65}ms`);
       observer.observe(target);
     });
-    return () => {
-      observer.disconnect();
-      targets.forEach((target) => target.classList.remove("reveal-ready", "is-revealed"));
-    };
+    return () => observer.disconnect();
   }, [reducedMotion, siteContent.projects, siteContent.partners]);
 
   useEffect(() => {
@@ -527,7 +526,7 @@ export default function Home() {
                 <i />
                 {rtl ? "منظومة متصلة" : "CONNECTED PLATFORM"}
               </span>
-              <span className="showcase-index">
+              <span className="showcase-index" dir="ltr">
                 0{selectedProduct + 1} / 03
               </span>
             </div>
